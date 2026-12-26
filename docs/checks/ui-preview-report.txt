@@ -1,0 +1,119 @@
+  ok  HiDPI layout and font rendering use the physical display DPI
+  png 01-plan-weixin.png (1600x1050)
+  ok  settings-style layout uses a full-height navigation pane beside a separate content page
+  ok  search is a real focusable TextBox framed inside the left navigation
+  ok  Weixin route is presented as a horizontal tree
+  ok  tree flows download -> landing -> follow-ups from left to right
+  ok  every follow-up step is one branch leaf
+  ok  all tree nodes have readable card sizes
+  ok  download and landing paths each expose a copy action
+  ok  the whole tree fits at the default window size
+  ok  search owns the initial keyboard focus scope
+  ok  Tab enters the painted Add action and then the application list
+  ok  arrows and Home/End move the selected application while focus stays in the list
+  png 22-plan-keyboard-focus.png (1600x1050)
+  ok  Tab reaches the edit action and both copy controls, then wraps to Add
+  ok  Escape from a painted action returns keyboard scope to search
+  ok  search filters the application navigation and selects the first match
+  ok  Shift+Tab reaches the clear button and Enter clears the query and restores search focus
+  ok  sidebar row hit region selects TBTool
+  ok  row click updates selected app and resets scroll
+  png 02-plan-tbtool.png (1600x1050)
+  ok  shorter window scrolls the tree without losing branches
+  png 03-plan-weixin-scrolled.png (1600x825)
+  ok  narrow window falls back to a vertical tree
+  png 12-plan-narrow-vertical.png (1250x1050)
+  ok  vertical route scrolls to its last branch and footer without clipping
+  ok  widening restores the horizontal tree; search reaches Chrome and renders its two-branch system route
+  png 13-plan-system-rule.png (1600x1050)
+  png 04-editor-apps.png (1400x988)
+  ok  editor apps tab renders a rule-grouped tree
+  ok  editor tree exposes an expandable rule group and its app leaves
+  ok  clicking an editor tree group collapses its app leaves
+  png 04b-editor-apps-collapsed.png (1400x988)
+  ok  clicking the collapsed group again expands its app leaves
+  ok  editor tab hit region switches to download locations
+  png 05-editor-locations.png (1400x988)
+  ok  download locations tab renders as a folder-grouped tree
+  ok  location tree exposes a folder branch and its location leaf
+  ok  collapsing a location folder hides its leaves while the tree stays valid
+  png 05b-editor-locations-collapsed.png (1400x988)
+  ok  expanding the location folder restores its leaves
+  ok  editor tab hit region switches to rules
+  png 06-editor-rules.png (1400x988)
+  ok  route rules tab renders as a target-root tree
+  ok  rule tree exposes target branches and rule leaves
+  ok  collapsing a target branch hides its rules while the tree stays valid
+  png 06b-editor-rules-collapsed.png (1400x988)
+  ok  expanding the target branch restores its rule leaves
+  ok  editor exposes app/location/rule edit and delete actions for visible rows
+  ok  visible app rows provide edit and delete hit regions
+  ok  Tab reaches editor branches and Enter collapses the focused branch
+  ok  Enter on the focused branch again expands its app leaves
+  ok  Tab reaches editor tabs and Enter activates the focused tab
+  ok  Left arrow on a focused tab moves to the adjacent editor tab
+  png 07-record-new-app.png (812x1062)
+  ok  compact record form scrolls vertically without a horizontal scrollbar
+  ok  record dialog detects unsaved draft changes
+  png 08-confirm-delete.png (608x288)
+  ok  destructive confirmation starts on Cancel and Tab/arrows cycle visible focus
+  ok  Enter on the focused safe Cancel dismisses a destructive confirmation
+  ok  neutral information prompt focuses its primary action and Space accepts it
+  ok  AI settings dialog exposes endpoint, model and masked key fields
+  png 19-ai-settings.png (800x708)
+  ok  light theme uses opaque neutral layers and accessible text contrast
+  ok  live theme switch follows dark mode and accent without recreating the window
+  ok  dark theme uses charcoal layer cards and readable secondary text
+  png 15-dark-plan-weixin.png (1600x1050)
+  ok  switching back restores the light palette in place
+  ok  dark editor keeps its app tree and follows the themed window background
+  png 16-dark-editor-apps.png (1400x988)
+  ok  dark form controls adopt the dark input surface
+  png 17-dark-record-app.png (812x1062)
+  ok  dark AI settings dialog follows theme surfaces
+  png 20-dark-ai-settings.png (800x708)
+  ok  dark confirmation dialog uses the dark surface
+  png 18-dark-confirm-delete.png (608x288)
+  ok  system theme detection follows Windows app mode and DWM accent color
+  ok  new-app dialog exposes all expected inputs
+  ok  unregistered category is blocked inline
+  ok  failed validation keeps the draft alive
+  ok  WPS Office saved through real dialog
+  ok  new app route is generated automatically
+  ok  saved app id is reported back to the editor for reveal
+  ok  new app edit was written to disk
+  ok  location dialog exposes path field
+  ok  edited download path resolves for the current month
+  ok  location editor keeps the YYYY-MM template on disk
+  ok  rule dialog exposes template field
+  ok  new rule placeholder marks app as missing a parameter
+  ok  incomplete target is blocked from copy
+  ok  missing parameter hides target copy while download copy remains
+  png 09-plan-missing-parameter.png (1600x1050)
+  png 10-editor-missing-badges.png (1400x988)
+  ok  existing app editor exposes the new required parameter
+  ok  completed parameter restores the generated target
+  png 11-plan-completed-route.png (1600x1050)
+  ok  fresh process-style load restores the edits
+  ok  new-app form exposes AI prompt, action, settings and status controls
+  ok  AI empty input is blocked without calling a model
+  ok  AI click runs in background then fills application name
+  ok  AI request carries current rules, actual categories and user description
+  ok  AI fills rule and download location draft
+  ok  AI fills category and softwareName into real form controls
+  ok  AI fills extra reason and additional steps
+  ok  AI fill reports confidence and keeps reason for review
+  ok  AI only fills the form and never auto-saves
+  ok  AI-filled form is marked as unsaved changes
+  ok  AI and save controls re-enable after background work
+  png 21-ai-filled-app.png (812x1062)
+  ok  unregistered AI category reports inline error
+  ok  failed AI verdict keeps the previously filled draft untouched
+  ok  controls recover after a failed AI verdict
+  ok  reviewed AI suggestion saves as a normal app
+  ok  saved AI-assisted app compiles to the configured target
+  ok  AI-assisted app persists across reload
+  ok  AI settings dialog exposes editable fields and save action
+  ok  AI settings dialog saves encrypted configuration to isolated folder
+  ok  AI settings dialog values are reloaded correctly
+UI PREVIEW: ALL 94 CHECKS PASSED

@@ -1,0 +1,151 @@
+  ok  initial sample apps count
+  ok  initial locations count
+  ok  initial rules count
+  ok  initial roadmap is valid
+  ok  installed-app registers ten example categories
+  ok  AI category registered
+  ok  Dev category registered
+  ok  GamePlatform category registered
+  ok  Network category registered
+  ok  installed-app template uses per-user Programs
+  ok  portable template uses Tools under the user profile
+  ok  steam-game template points at the default Steam common folder
+  ok  other-game template uses Games under the user profile
+  ok  game-tool template uses Games under the user profile
+  ok  chat-data template separates chat files from apps
+  ok  temp-cache template lives under Downloads\Temp
+  ok  app-data template uses roaming app data
+  ok  inbox location is stored as a portable environment template
+  ok  default rules contain no YYYY-MM folder
+  ok  Weixin app name
+  ok  TBTool version parameter
+  ok  all default path templates are environment based
+  ok  no DSH-specific rule remains in the generic sample
+  ok  no hardcoded user profile path is baked into default data
+  ok  example includes all eight rule groups
+  ok  all app rule and location references exist
+  ok  TBTool download path expands to the current user's Downloads
+  ok  TBTool target expands environment variables
+  ok  environment expansion alone does not mark a month note
+  ok  TBTool copy allowed
+  ok  TBTool missing params empty
+  ok  stored template keeps its portable form
+  ok  Weixin install target expands to per-user Programs
+  ok  Weixin chat destination in steps is clear
+  ok  Weixin has at least five next steps
+  ok  raw location stays a template
+  ok  compiled location is expanded for display and copy
+  ok  expanded default location needs no month substitution
+  ok  Steam app target
+  ok  Steam note points to its steamapps library
+  ok  Chrome keeps its default Program Files location
+  ok  App data target expands roaming app data
+  ok  Other game target
+  ok  Steam library rule target
+  ok  Steam game resolves with gameName
+  ok  Steam game without gameName is flagged
+  ok  every sample app is covered by the expected-target table
+  ok  all 23 sample apps compile to expanded expected paths
+  ok  every app id is unique and every route is complete and copyable
+  ok  installed-app sample covers all registered categories
+  ok  nested vendor folder names are accepted
+  ok  system rule leaves the default location intact
+  ok  download-content and fallback start at expanded Downloads
+  ok  sample apps occupy 8 rule groups
+  ok  sample locations occupy 4 parent folders
+  ok  December month
+  ok  January month
+  ok  Month token resolved for January
+  ok  Environment variables resolve before month tokens
+  ok  Repeated month token resolved
+  ok  Unknown placeholders stay readable
+  ok  Null template resolves to empty
+  ok  Default expanded route has no month substitution note
+  ok  Month token after an environment variable resolves
+  ok  Month token after an environment variable is marked as a date note
+  ok  Stored month template remains unexpanded
+  ok  Unique placeholders extracted in order
+  ok  FillTemplate missing key stays untouched
+  ok  FillTemplate blank value stays untouched
+  ok  FillTemplate null input
+  ok  Rule edit recompiles every installed app
+  ok  Location edit resolves new template
+  ok  Location data keeps its template
+  ok  Manual app parameter reflected
+  ok  Manual app step reflected
+  ok  Missing placeholder reported
+  ok  Incomplete target cannot be copied
+  ok  Incomplete raw target shows placeholder
+  ok  Filled placeholder completes target
+  ok  Completed target can be copied
+  ok  Month token inside target also resolves
+  ok  JSON clone is deeply isolated
+  ok  Edited roadmap survives JSON round-trip
+  ok  Wrong schema version rejected
+  ok  Empty apps list is a valid saved state
+  ok  Duplicate rule id rejected
+  ok  Dangling rule reference rejected
+  ok  Dangling download reference rejected
+  ok  Missing collection rejected
+  ok  Missing app parameters rejected
+  ok  Missing data file loads initial sample apps
+  ok  No file is written before an edit
+  ok  Store commit saves edited roadmap
+  ok  Saved roadmap file exists
+  ok  Atomic save leaves no temp file
+  ok  Reloaded store reports no warning
+  ok  Saved app count persists
+  ok  Saved WPS route persists
+  ok  Saved location template persists
+  ok  Saved updatedAt is populated
+  ok  Deleting every app persists empty list
+  ok  Deleted apps stay deleted after reload
+  ok  Reset restores 23 sample apps
+  ok  Reset restores the portable inbox template
+  ok  Reset removes the added Design category
+  ok  Corrupt data falls back to initial
+  ok  Corrupt data warns the user
+  ok  Step lines split and trim
+  ok  Chinese and English category separators supported
+  ok  Generated id is unique and readable
+  ok  AI system prompt requires one JSON object only
+  ok  AI prompt forbids inventing rules or categories
+  ok  AI system prompt explains route placeholders
+  ok  AI prompt defers to the live roadmap instead of hardcoded drives
+  ok  AI user prompt carries every selectable rule id
+  ok  AI user prompt carries every selectable location id
+  ok  AI context includes registered categories and sample routes
+  ok  AI context includes actual user request
+  ok  AI request uses configured model and two chat messages
+  ok  AI request is non-streaming low-temperature JSON mode
+  ok  AI chat URL accepts base URL with or without slash
+  ok  AI chat URL does not double-append completions
+  ok  Default AI endpoint and model are generic configurable placeholders
+  ok  AI valid verdict parses name, rule, location, confidence and reason
+  ok  AI valid verdict parses placeholder parameters
+  ok  AI valid verdict parses extra route guidance
+  ok  AI valid verdict yields a complete configurable route
+  ok  AI parser tolerates markdown fences and surrounding prose
+  ok  AI category is canonicalized case-insensitively
+  ok  AI JSON extraction ignores braces inside strings
+  ok  AI may choose no-parameter fallback rule
+  ok  AI missing name falls back to user input
+  ok  AI unknown rule is rejected
+  ok  AI unknown download location is rejected
+  ok  AI unregistered category is rejected
+  ok  AI missing placeholder is rejected
+  ok  AI softwareName with whitespace is rejected
+  ok  AI non-JSON answer is rejected
+  ok  AI truncated JSON is rejected
+  ok  AI non-text parameter is rejected
+  ok  AI empty input is rejected before any request
+  ok  AI settings file is written in isolated data directory
+  ok  AI API key is never stored as plaintext
+  ok  AI settings reports saved encrypted key
+  ok  AI settings round-trip endpoint and model
+  ok  AI settings decrypts key for current Windows user
+  ok  AI blank key keeps previously encrypted key
+  ok  AI settings rejects invalid endpoint and blank model
+  ok  Rejected AI settings do not corrupt saved values
+  ok  AI settings honor documented DRP_AI_* environment fallbacks
+ALL 150 CHECKS PASSED
